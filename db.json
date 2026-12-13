@@ -1,0 +1,52 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "customerName": "Emma Thompson",
+      "accountNumber": "112233",
+      "accountType": "Savings"
+    },
+    {
+      "id": 2,
+      "customerName": "James Rodriguez",
+      "accountNumber": "445566",
+      "accountType": "Checking"
+    },
+    {
+      "id": 3,
+      "customerName": "Sophia Chen",
+      "accountNumber": "778899",
+      "accountType": "Savings"
+    },
+    {
+      "id": 4,
+      "customerName": "Michael Okafor",
+      "accountNumber": "101112",
+      "accountType": "Business"
+    },
+    {
+      "id": 5,
+      "customerName": "Olivia Martinez",
+      "accountNumber": "131415",
+      "accountType": "Student"
+    },
+    {
+      "id": 6,
+      "customerName": "William Kim",
+      "accountNumber": "161718",
+      "accountType": "Checking"
+    },
+    {
+      "id": 7,
+      "customerName": "Isabella Rossi",
+      "accountNumber": "192021",
+      "accountType": "Savings"
+    },
+    {
+      "id": 8,
+      "customerName": "Alexander Patel",
+      "accountNumber": "222324",
+      "accountType": "Business"
+    }
+  ]
+}

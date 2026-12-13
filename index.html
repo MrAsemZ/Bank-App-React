@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bank App - React Account Management</title>
+  <meta name="description" content="A React practice project for managing customer bank accounts with a modern UI" />
+</head>
+<body>
+  <div id="root">
+    <div class="loading-screen" id="loading-screen">
+      <div class="loading-spinner" aria-hidden="true"></div>
+      <h1 class="app-title">Bank App</h1>
+      <p class="app-tagline">React Account Management</p>
+      <p class="loading-text">Loading accounts...</p>
+      <p class="loading-subtext">Connecting to API server</p>
+    </div>
+  </div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script>
+    // Hide loading screen once React app mounts
+    const observer = new MutationObserver(() => {
+      const root = document.getElementById('root');
+      if (root && root.children.length > 1) {
+        const loading = document.getElementById('loading-screen');
+        if (loading) loading.style.display = 'none';
+        observer.disconnect();
+      }
+    });
+    observer.observe(document.getElementById('root'), { childList: true });
+  </script>
+</body>
+</html>
